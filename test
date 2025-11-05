@@ -1,0 +1,99 @@
+ok now let me show you what kinds of graphs and charts i want in our dashboard.
+ok... if u want to get hows our dashboard looks like  we have ./visuals_refrence at their i added 9 jpgs. and each jpgs have many charts and graphs . so we have to create 9 pages which have all the graphs and charts as shown in our ./visuals_refrence.
+
+and if you want to understand what kind of data we are using. or we can fetch those datas. and how to build logics. so we have ./json/ folder. in ./json/ folder we have 8 json files. with the help of this kind of data we have to create 9 visual dashboard as shown in ./visuals_reference...
+
+and during creating charts we have to fetch all details from our database. 
+
+and make sure all the charts and graphs are advanced. when we hover any part it shows the data.
+
+if u can search i can provide you google lookerstudio url at there all the charts are present 
+https://lookerstudio.google.com/reporting/7c4bef90-4717-4622-8bd7-7d9abfcdf4d6/page/p_1bbbw0hiwd
+
+we have to build chart as advance as google looker studio charts are.
+
+let me explain you our visuals_reference jpgs what they contain and what kinds of data it have.
+i will give you label and their values if it possible. we have you get those values from our databse. it may different.
+
+
+Dashboards
+1. Rural Water Supply Department - Jal Jeevan Mission.jpg
+a) at top we have some value in card Villages Covered : 1,465, House Connection Provided : 70,932, House Connections Planned : 280,323, Total Expenditure (in Lakhs) : 92,984.61, Capex/Connection : ₹3,696, 
+b) we have column chart y axis have cities name and x axis have amount. we have two column for each cities on is Total expenditure, and another one is House connections provided
+c) we have column chart y axis have New scheme and retrofit and x axis have amount.
+new scheme and retrofit have two columns one if Total Est. Cost and another one is Total expenditure
+d) we have exploded pie chart Taluka wise House Connections Provided it contains percentage of house connections taluka wise.
+e) we have pie chart Water Source Type by Total Expenditure which have percentage of Expenditure Ground Water, Bulk water supply, Ground water & Surf… ,Surface Water
+f) we have pie chart Water Distribution by Total Expenditure which contains Electric, Not Updated, Gravity, ,Electric Solar, Solar, Electric Gravity and Solar
+
+2. Rural Water Supply Department - Jal Jeevan Mission-B.jpg
+
+
+
+## second
+i have add all the charts with folder name names in our ./visual_reference
+
+we have to generate all the charts on the dashboard.
+i have added single single charts pngs. read all pngs and generate all charts and graphs and tables etc etc as shown in pngs.
+
+visuals_refrence/
+├── Department of Agriculture Birsa Munda Agricultural Revolution Scheme ( Outside the area )
+│   ├── 1.png
+│   ├── 2.png
+│   ├── 3.png
+│   ├── 4.png
+│   └── 5.png
+├── Department of Agriculture Birsa Munda Agricultural Revolution Scheme ( within the region )
+│   ├── 1.png
+│   ├── 2.png
+│   ├── 3.png
+│   └── 4.png
+├── Department of Agriculture Dr. Babasaheb Ambedkar Agricultural Self-Reliance Scheme
+│   ├── 1.png
+│   ├── 2.png
+│   ├── 3.png
+│   └── 4.png
+├── Rural Water Supply Department - Jal Jeevan Mission
+│   ├── 1.png
+│   ├── 2.png
+│   ├── 3.png
+│   ├── 4.png
+│   ├── 5.png
+│   └── 6.png
+├── Rural Water Supply Department - Jal Jeevan Mission-B
+│   ├── 1.png
+│   ├── 2.png
+│   ├── 3.png
+│   └── 4.png
+├── Social Welfare Department - Development of settlements of Scheduled Castes and Neo-Buddhist communities
+│   ├── 1.png
+│   ├── 2.png
+│   ├── 3.png
+│   └── 4.png
+├── Social Welfare Department - Zilla Parishad 5 percent Disabled Cess
+│   ├── 1.png
+│   ├── 2.png
+│   └── 3.png
+├── Water and Sanitation Department - Biological water sample inspection report
+│   ├── 1.png
+│   ├── 2.png
+│   ├── 3.png
+│   └── 4.png
+└── Water and Sanitation Department - TCL  Sample Inspection Report
+    ├── 1.png
+    ├── 2.png
+    ├── 3.png
+    ├── 4.png
+    └── 5.png
+
+10 directories, 39 files
+
+we have 9 folders and each folders define our dashboard. and it contains charts type of charts which we have to display on our dashboard.
+
+all charts , graohs etc etc get all details from the database.
+
+if you want to study what kind of data we are storing in database so can check it or we have ./json folder at their we have database sample data, what kind of data stored in our databse.
+
+make sure to create advance charts graphs etc when user hover i shows toolip etc which help to read data.we have to create advance charts graphs etc as advance as google looker studio.
+
+update our all dashboard. make sure data fetch from databse

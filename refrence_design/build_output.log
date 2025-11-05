@@ -1,0 +1,141 @@
+
+> free-nextjs-admin-dashboard@2.0.2 build
+> next build
+
+(node:46217) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///home/asdf/Documents/nextjs/tailAdmin/next.config.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /home/asdf/Documents/nextjs/tailAdmin/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+   ▲ Next.js 15.2.3
+
+   Creating an optimized production build ...
+Failed to compile.
+
+./src/components/header/NotificationDropdown.jsx
+Error:   [31mx[0m Expected corresponding JSX closing tag for <ul>
+     ,-[[36;1;4m/home/asdf/Documents/nextjs/tailAdmin/src/components/header/NotificationDropdown.jsx[0m:120:1]
+ [2m117[0m |                 </span>
+ [2m118[0m |               </span>
+ [2m119[0m |             </DropdownItem>
+ [2m120[0m |           </li>
+     : [35;1m          ^^^^^[0m
+ [2m121[0m | 
+ [2m122[0m |             <DropdownItem
+ [2m123[0m |               onItemClick={closeDropdown}
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/components/header/NotificationDropdown.jsx
+./src/layout/AppHeader.jsx
+./src/app/(admin)/layout.jsx
+
+./src/components/header/UserDropdown.jsx
+Error:   [31mx[0m Expected corresponding JSX closing tag for <Dropdown>
+    ,-[[36;1;4m/home/asdf/Documents/nextjs/tailAdmin/src/components/header/UserDropdown.jsx[0m:68:1]
+ [2m65[0m |           <span className="mt-0.5 block text-theme-xs text-gray-500 dark:text-gray-400">
+ [2m66[0m |             randomuser@pimjo.com
+ [2m67[0m |           </span>
+ [2m68[0m |         </div>
+    : [35;1m        ^^^^^^[0m
+ [2m69[0m | 
+ [2m70[0m |         <ul className="flex flex-col gap-1 pt-4 pb-3 border-b border-gray-200 dark:border-gray-800">
+ [2m71[0m |           <li>
+    `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/components/header/UserDropdown.jsx
+./src/layout/AppHeader.jsx
+./src/app/(admin)/layout.jsx
+
+./src/components/ui/dropdown/Dropdown.jsx
+Error:   [31mx[0m Expected ',', got ':'
+    ,-[[36;1;4m/home/asdf/Documents/nextjs/tailAdmin/src/components/ui/dropdown/Dropdown.jsx[0m:12:1]
+ [2m 9[0m |   const dropdownRef = useRef(null);
+ [2m10[0m | 
+ [2m11[0m |  useEffect(() => {
+ [2m12[0m |   const handleClickOutside = (event: MouseEvent) => {
+    : [35;1m                                   ^[0m
+ [2m13[0m |     if (
+ [2m14[0m |       dropdownRef.current &&
+ [2m15[0m |       !dropdownRef.current.contains(event.target) &&
+    `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/components/ui/dropdown/Dropdown.jsx
+./src/components/ecommerce/MonthlySalesChart.jsx
+
+./src/layout/AppSidebar.jsx
+Error:   [31mx[0m Expected corresponding JSX closing tag for <nav>
+     ,-[[36;1;4m/home/asdf/Documents/nextjs/tailAdmin/src/layout/AppSidebar.jsx[0m:365:1]
+ [2m362[0m |               </h2>
+ [2m363[0m |               {renderMenuItems(othersItems, "others")}
+ [2m364[0m |             </div>
+ [2m365[0m |           </div>
+     : [35;1m          ^^^^^^[0m
+ [2m366[0m |         </nav>
+ [2m367[0m |         {isExpanded || isHovered || isMobileOpen ? <SidebarWidget /> }
+ [2m368[0m |       </div>
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/layout/AppSidebar.jsx
+./src/app/(admin)/layout.jsx
+
+./src/components/calendar/Calendar.jsx
+Error:   [31mx[0m 'const' declarations must be initialized
+    ,-[[36;1;4m/home/asdf/Documents/nextjs/tailAdmin/src/components/calendar/Calendar.jsx[0m:95:1]
+ [2m92[0m |       );
+ [2m93[0m |     } else {
+ [2m94[0m |       // Add new event
+ [2m95[0m |       const newEvent: CalendarEvent = {
+    : [35;1m            ^^^^^^^^[0m
+ [2m96[0m |         id: Date.now().toString(),
+ [2m97[0m |         title: eventTitle,
+ [2m98[0m |         start: eventStartDate,
+    `----
+  [31mx[0m Expected a semicolon
+    ,-[[36;1;4m/home/asdf/Documents/nextjs/tailAdmin/src/components/calendar/Calendar.jsx[0m:95:1]
+ [2m92[0m |       );
+ [2m93[0m |     } else {
+ [2m94[0m |       // Add new event
+ [2m95[0m |       const newEvent: CalendarEvent = {
+    : [35;1m                    ^[0m
+ [2m96[0m |         id: Date.now().toString(),
+ [2m97[0m |         title: eventTitle,
+ [2m98[0m |         start: eventStartDate,
+    `----
+  [31mx[0m Expected ';', '}' or <eof>
+     ,-[[36;1;4m/home/asdf/Documents/nextjs/tailAdmin/src/components/calendar/Calendar.jsx[0m:96:1]
+ [2m 93[0m |         } else {
+ [2m 94[0m |           // Add new event
+ [2m 95[0m |           const newEvent: CalendarEvent = {
+ [2m 96[0m | [35;1m,[0m[35;1m-[0m[35;1m>[0m         id: Date.now().toString(),
+ [2m 97[0m | [35;1m|[0m[35;1m-[0m[35;1m>[0m         title: eventTitle,
+     : [35;1m`[0m[35;1m---[0m[33;1m             ^[0m
+     : [35;1m`[0m[35;1m---[0m[35;1m-[0m [35;1mThis is the expression part of an expression statement[0m
+ [2m 98[0m |             start: eventStartDate,
+ [2m 99[0m |             end: eventEndDate,
+ [2m100[0m |             allDay: true,
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/components/calendar/Calendar.jsx
+./src/app/(admin)/(others-pages)/calendar/page.jsx
+
+
+> Build failed because of webpack errors

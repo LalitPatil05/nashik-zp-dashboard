@@ -1,0 +1,104 @@
+╔════════════════════════════════════════════════════════════════╗
+║                                                                ║
+║         NASHIK ZILLA PARISHAD DASHBOARD                       ║
+║         Production-Ready Government Dashboard                  ║
+║                                                                ║
+╚════════════════════════════════════════════════════════════════╝
+
+🚀 QUICK START (3 STEPS):
+═══════════════════════════════════════════════════════════════
+
+Step 1: Make sure MongoDB is running
+   $ sudo systemctl start mongod
+
+Step 2: Setup admin user and install dependencies  
+   $ ./quickstart.sh
+   
+   (OR manually: npm install && npm run setup)
+
+Step 3: Start the development server
+   $ npm run dev
+
+   Then open: http://localhost:3000
+
+📋 DEFAULT LOGIN:
+═══════════════════════════════════════════════════════════════
+   Email:    admin@nashikzp.gov.in
+   Password: admin123
+   
+   ⚠️  CHANGE PASSWORD IMMEDIATELY AFTER FIRST LOGIN!
+
+📚 DOCUMENTATION:
+═══════════════════════════════════════════════════════════════
+   • SETUP_GUIDE.md    - Complete setup instructions
+   • README.md         - Full documentation
+   • PROJECT_SUMMARY.md - Technical overview
+
+✨ FEATURES:
+═══════════════════════════════════════════════════════════════
+   ✅ Role-based authentication (Admin/Moderator/User)
+   ✅ Dashboard with KPIs and charts
+   ✅ Farmer subsidies management
+   ✅ Water quality JJM schemes tracking
+   ✅ CSV import/export functionality
+   ✅ User management
+   ✅ Audit logs
+   ✅ Mobile responsive design
+   ✅ India timezone (Asia/Kolkata)
+
+🔧 PROJECT STRUCTURE:
+═══════════════════════════════════════════════════════════════
+   csv/              - CSV files for import
+   src/app/          - Pages and API routes
+   src/components/   - React components
+   src/models/       - Database models
+   src/store/        - Redux store
+   src/utils/        - Helper functions
+   scripts/          - Setup scripts
+
+📊 CSV FILES READY FOR IMPORT:
+═══════════════════════════════════════════════════════════════
+   • Krushi - ZP Nashik.csv (36 KB)
+   • Krushi - ZP Nashik - scp.csv (50 KB)
+   • Krushi - ZP Nashik - TSPs.csv (65 KB)
+   • Pani Gunvatta - Nashik Zilla Parishad JJM.csv (372 KB)
+   • And 4 more CSV files...
+
+🎯 AFTER LOGIN, YOU CAN:
+═══════════════════════════════════════════════════════════════
+   1. Import CSV data (Admin menu → Import Data)
+   2. View dashboard analytics
+   3. Manage farmer subsidies
+   4. Track JJM schemes
+   5. Create additional users
+   6. Export data to Excel
+   7. View audit logs
+
+🛠️ TECH STACK:
+═══════════════════════════════════════════════════════════════
+   • Next.js 15 (App Router, JavaScript)
+   • MongoDB (Local)
+   • Material-UI + Tailwind CSS
+   • NextAuth.js (Authentication)
+   • Redux Toolkit (State Management)
+   • Chart.js (Visualizations)
+   • React Toastify (Notifications)
+
+📞 TROUBLESHOOTING:
+═══════════════════════════════════════════════════════════════
+   If MongoDB won't start:
+   $ sudo systemctl status mongod
+   $ sudo systemctl restart mongod
+   
+   If port 3000 is busy:
+   $ npx kill-port 3000
+   
+   For more help, see SETUP_GUIDE.md
+
+🎉 PROJECT STATUS: ✅ COMPLETE & READY TO USE
+
+═══════════════════════════════════════════════════════════════
+   Built for: Nashik Zilla Parishad
+   Version:   1.0.0
+   Date:      October 2025
+═══════════════════════════════════════════════════════════════
